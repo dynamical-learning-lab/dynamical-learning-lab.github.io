@@ -7,7 +7,7 @@
   title: "A novel approach to classification of ECG arrhythmia types with latent ODEs"
   authors: "Yan, A.; Sampson, M.; Melchior, P."
   journal: "NeurIPS 2025 TS4H workshop"
-  img: static/ecg_sample_dll.png
+  url: https://timeseries4health.github.io/
 -
   title: "Path-minimizing latent ODEs for improved extrapolation and inference"
   authors: "Sampson, M.; Melchior, P."
