@@ -1,4 +1,19 @@
 -
+  title: "Interleaved Noise Injection Improves Clean, Corrupted, and OOD Performance"
+  authors: "Wiemann, M.; Melchior, P.; Saydjari, A."
+  journal: "arXiv:2607.14466"
+  url: https://arxiv.org/abs/2607.14466
+-
+  title: "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking"
+  authors: "Wiemann, M.; Smith, L.; Melchior, P.; Mishra-Sharma, S.; Wilson, A.; Izmailov, P.; Cuesta-Lázaro, C."
+  journal: "arXiv:2605.26087 (NeurIPS under review)"
+  url: https://arxiv.org/abs/2605.26087
+-
+  title: "Transfer learning beyond the standard model"
+  authors: "Krishnaraj, V.; Bayer, A.; Jespersen, C.; Melchior, P."
+  journal: "Journal of Cosmology and Astroparticle Physics, 2026, 2026, 026"
+  url: https://doi.org/10.1088/1475-7516/2026/06/026
+-
   title: "Dynamics of Learning: Generative Schedules from Latent ODEs"
   authors: "Sampson, M.; Melchior, P."
   journal: "arXiv:2509.23052"
