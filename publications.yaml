@@ -1,12 +1,22 @@
 -
+  title: "Data challenges in large-scale transient groundwater modeling using machine learning"
+  authors: "Ma, Y.; Tijerina-Kreuzer, D.; Defnet, A.; Bennett, A.; Melchior, P.; Condon, L.; Maxwell, R."
+  journal: "Advances in Water Resources, 2026, 217, 105453"
+  url: https://doi.org/10.1016/j.advwatres.2026.105453
+-
+  title: "Data-driven Discovery of Lie Symmetries and First Integrals with Latent ODEs"
+  authors: "Wiemann, M.; Melchior, P."
+  journal: "arXiv:2610.35967 (NeurIPS 2027 NeurReps workshop accepted)"
+  url: https://arxiv.org/abs/2610.35967
+-
   title: "Interleaved Noise Injection Improves Clean, Corrupted, and OOD Performance"
   authors: "Wiemann, M.; Melchior, P.; Saydjari, A."
-  journal: "arXiv:2607.14466"
+  journal: "arXiv:2607.14466 (TMLR, under review)"
   url: https://arxiv.org/abs/2607.14466
 -
   title: "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking"
   authors: "Wiemann, M.; Smith, L.; Melchior, P.; Mishra-Sharma, S.; Wilson, A.; Izmailov, P.; Cuesta-Lázaro, C."
-  journal: "arXiv:2605.26087 (NeurIPS under review)"
+  journal: "arXiv:2605.26087 (NeurIPS 2026 accepted)"
   url: https://arxiv.org/abs/2605.26087
 -
   title: "Transfer learning beyond the standard model"
@@ -14,17 +24,27 @@
   journal: "Journal of Cosmology and Astroparticle Physics, 2026, 026"
   url: https://doi.org/10.1088/1475-7516/2026/06/026
 -
-  title: "Dynamics of Learning: Generative Schedules from Latent ODEs"
-  authors: "Sampson, M.; Melchior, P."
-  journal: "arXiv:2509.23052"
-  url: https://arxiv.org/abs/2509.23052
--
   title: "A novel approach to classification of ECG arrhythmia types with latent ODEs"
   authors: "Yan, A.; Sampson, M.; Melchior, P."
-  journal: "NeurIPS 2025 TS4H workshop"
-  url: https://timeseries4health.github.io/
+  journal: "arXiv:2511.16933 (NeurIPS 2025 TS4H workshop accepted)"
+  url: https://arxiv.org/abs/2511.16933
+-
+  title: "Optimization as a Dynamical System: Generative Schedules from Latent ODEs"
+  authors: "Sampson, M.; Melchior, P."
+  journal: "arXiv:2509.23052 (TMLR accepted)"
+  url: https://arxiv.org/abs/2509.23052
 -
   title: "Path-minimizing latent ODEs for improved extrapolation and inference"
   authors: "Sampson, M.; Melchior, P."
   journal: "Machine Learning: Science and Technology, 2025, 6, 025047"
   url: https://iopscience.iop.org/article/10.1088/2632-2153/addc34
+-
+  title: "Simulation-based inference for parameter estimation of complex watershed simulators"
+  authors: "Hull, R.; Leonarduzzi, E.; De La Fuente, L.; Viet Tran, H.; Bennett, A.; Melchior, P. and 2 co-authors"
+  journal: "Hydrology and Earth System Sciences, 2024, 28, 4685"
+  url: https://doi.org/10.5194/hess-28-4685-2024
+-
+  title: "Spatio-Temporal Machine Learning for Regional to Continental Scale Terrestrial Hydrology"
+  authors: "Bennett, A.; Tran, H.; De la Fuente, L.; Triplett, A.; Ma, Y.; Melchior, P. and 2 co-authors"
+  journal: "Journal of Advances in Modeling Earth Systems, 2024, 16, e2023MS004095"
+  url:  https://doi.org/10.1029/2023MS004095
